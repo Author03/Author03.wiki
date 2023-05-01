@@ -3,7 +3,7 @@
 
 Good SEO web designing is crucial for the growth and success of your business. Here is a detailed guide to enhance your SEO web development practices. 
 
-**Introduction: **
+**Introduction:**
 
 The website is the face of your business that helps potential customers to distinguish and learn about your business activities. Without appropriate website design SEO, businesses may fail to create a unique identity and stand out from the competition. Creating an SEO-friendly website will allow your web pages to appear more frequently on search engine results pages (SERPs) and grab better opportunities. 
 
