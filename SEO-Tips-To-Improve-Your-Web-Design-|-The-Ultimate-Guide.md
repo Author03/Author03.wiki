@@ -38,7 +38,7 @@ Most businesses are aware of the fact that regularly updated content is viewed a
 
 With significant years of experience in the industry, we can help discover the numerous ways SEO in website design can benefit your business. Hand over your marketing responsibilities to us and enjoy a hassle-free digital marketing experience throughout your business journey. 
 
-**FAQs **
+**FAQs**
 
 **How Is Web Design And SEO Related?**
 
