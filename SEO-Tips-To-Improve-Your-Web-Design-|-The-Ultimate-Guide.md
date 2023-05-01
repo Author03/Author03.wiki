@@ -16,7 +16,7 @@ Since billions of search users rely heavily on search engines for their everyday
 
 An SEO-friendly website will allow you to attract organic visitors, create responsive and fast web design SEO structures and unique web content, and achieve a higher ranking on SERP. SEO-friendly websites are easier to navigate compared to non-SEO-friendly websites. SEO in website design can tremendously impact your marketing efforts throughout your business journey. 
 
-**Tips To Improve Your SEO Web Design **
+**Tips To Improve Your SEO Web Design**
 
 Let us look at some incredible tips to improve your SEO web development tactics and level-up marketing games. 
 
@@ -24,7 +24,7 @@ Let us look at some incredible tips to improve your SEO web development tactics 
 
 All your efforts might go in vain if Google and other search engines fail to navigate and index your website content. SEO in website development helps discover relevant and authoritative keywords that can boost your website visitors and appear on specific search topics. Avoid keyword stuffing, as it can make your website look manipulative and lower your rankings on search pages. 
 
-2. **Build a link-worthy site **
+2. B**uild a link-worthy site**
 
 Acquiring hyperlinks from other websites can improve the credibility and authority of your website. However, getting links from reliable and authoritative websites can be challenging. Websites with quality content and SEO-rich features often attract more hyperlinks from other websites. At Clickmatix, we offer a wide range of SEO services, from SEO web development to link building. We are a one-stop solution to all your digital marketing needs. 
 
@@ -58,7 +58,7 @@ Yes! At Clickmatix, we use technologically advanced and white-hat SEO practices 
 
 SEO website design practices can be the ultimate game changer for businesses looking to attract more audiences and improve their ranking on search engines. SEO web design practices can help improve users' experience, increase customer interactions, and take your marketing game to the next level. 
 
-**How To Practice SEO Web Design In Your Business? **
+**How To Practice SEO Web Design In Your Business?**
 
 If this is your first time investing in SEO web design, consider starting with basic SEO web design practices such as updating or creating content with relevant keywords, writing unique titles/descriptions for your content, optimising title tags for SEO, and levelling up the site’s loading speed. Partner with us today to experience the most satisfying and result-driven web design SEO services. 
 
