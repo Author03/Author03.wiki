@@ -69,7 +69,7 @@ When it comes to improving your SERP ranking and online presence, both SEO and w
 
 Choose Clickmatix to Achieve Higher Ranking and Drive Maximum Traffic via Website
 
-As a leading SEO Perth Agency, we understand what it takes to create relevant and impactful content on the internet. We offer various customisable website SEO design services to ensure complete client satisfaction. All you have to do is state your requirements for our SEO web designers, and we will find the best solutions at affordable and reasonable rates.
+As a leading [SEO Perth Agency](https://www.clickmatix.com.au/seo/perth/), we understand what it takes to create relevant and impactful content on the internet. We offer various customisable website SEO design services to ensure complete client satisfaction. All you have to do is state your requirements for our SEO web designers, and we will find the best solutions at affordable and reasonable rates.
 
 With years of expertise in the industry, our team of talented web developers works tirelessly to help bring your imagination into reality—partner with us to generate more leads and unlock incredible opportunities. 
 
