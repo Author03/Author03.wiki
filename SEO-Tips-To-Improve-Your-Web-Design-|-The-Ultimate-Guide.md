@@ -9,10 +9,10 @@ The website is the face of your business that helps potential customers to disti
 
 Since billions of search users rely heavily on search engines for their everyday activity, getting your brand heard and seen becomes more than important. Similarly, Google and other search engine platforms offer rank websites with easy crawlibility, engaging content, sufficient information, and appealing web design. Hence, it is crucial to invest in SEO-friendly websites to increase organic traffic and earn higher rankings on search engine pages. 
 
-**Before getting started with SEO tips for web designs let us first understand: **
+**Before getting started with SEO tips for web designs let us first understand:**
 
 
-**Why Is SEO Web Design Important? **
+**Why Is SEO Web Design Important?**
 
 An SEO-friendly website will allow you to attract organic visitors, create responsive and fast web design SEO structures and unique web content, and achieve a higher ranking on SERP. SEO-friendly websites are easier to navigate compared to non-SEO-friendly websites. SEO in website design can tremendously impact your marketing efforts throughout your business journey. 
 
